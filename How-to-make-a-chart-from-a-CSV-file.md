@@ -55,5 +55,7 @@ These bounds demonstrate the column roles; they are not calculated confidence in
 
 ## See also
 
+- [[Chart gallery and data recipes]]: sample data and finished examples for all chart types
+- [[How to customize chart axes and labels]]: scales, units, legends and reference lines
 - [[How to animate a chart]]: make its series appear one at a time
 - [[How to make a map]]

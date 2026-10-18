@@ -1,0 +1,7 @@
+From,To,Value
+Green beans,Roasting,100
+Roasting,Retail,60
+Roasting,Cafe,30
+Roasting,Roasting loss,10
+Retail,Sold in bags,60
+Cafe,Served in cups,30

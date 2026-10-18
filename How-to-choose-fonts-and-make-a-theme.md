@@ -45,6 +45,6 @@ In the Theme Builder, choose **Export > Theme File (.cadenza-theme)…**. This f
 
 **Export > reveal.js CSS…** produces a stylesheet for a reveal.js presentation. Use `.cadenza-theme` when you want to exchange an editable Cadenza theme.
 
-For styling specific to one presentation, **Document > Custom CSS** applies CSS after the theme. Scope rules to `.reveal`, as in the example shown in that field.
+For styling specific to one presentation, **Document > Custom CSS** applies CSS after the theme. Scope rules to `.reveal`, as in the example shown in that field. [[How to customize a presentation with CSS]] provides copyable rules and before-and-after examples.
 
 Continue with [[How to arrange objects with guides]] or [[How to export and share a presentation]].

@@ -1,0 +1,8 @@
+From,To,Value
+Farm,Cooperative,3
+Farm,Roastery,5
+Cooperative,Roastery,4
+Roastery,Cafe,6
+Roastery,Shop,4
+Cafe,Customers,8
+Shop,Customers,6

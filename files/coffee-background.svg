@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>Coffee background</title>
+  <desc>A warm cream background with three decorative coffee-bean outlines on the right and open space on the left.</desc>
+  <rect width="1280" height="720" fill="#fff7ed"/>
+  <circle cx="1130" cy="340" r="410" fill="#fed7aa" opacity=".45"/>
+  <g fill="#f5d0a9" stroke="#92400e" stroke-width="9">
+    <g transform="translate(1000 205) rotate(30)">
+      <ellipse rx="60" ry="92"/>
+      <path d="M0-80C-48-25 48 25 0 80" fill="none"/>
+    </g>
+    <g transform="translate(1110 450) rotate(-25)">
+      <ellipse rx="60" ry="92"/>
+      <path d="M0-80C-48-25 48 25 0 80" fill="none"/>
+    </g>
+    <g transform="translate(865 540) rotate(55)">
+      <ellipse rx="46" ry="72"/>
+      <path d="M0-62C-38-20 38 20 0 62" fill="none"/>
+    </g>
+  </g>
+</svg>

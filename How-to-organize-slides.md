@@ -37,3 +37,5 @@ Use **Document > Playback > Auto-advance** to set the presentation's interval in
 To set a different interval for one slide, select it, click an empty part of the canvas and open **Animate > Auto-advance**. Here, `0` means **use the presentation setting**; it does not disable an interval set for the whole presentation.
 
 Auto-advance also steps through builds. Rehearse the actual timing with **F5**, especially on slides with video or several builds. See [[How to build a slide step by step]] and [[How to present with the presenter display]].
+
+For a complete example with a downloadable deck, follow [[How to make a presentation play automatically]].
