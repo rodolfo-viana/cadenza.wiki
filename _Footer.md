@@ -1,0 +1,1 @@
+[[Home]] · [[Keyboard shortcuts]] · [[Troubleshooting]] · [Download Cadenza](https://github.com/rodolfo-viana/cadenza/releases) · [Report a bug](https://github.com/rodolfo-viana/cadenza/issues/new/choose)
